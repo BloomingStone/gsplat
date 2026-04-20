@@ -20,7 +20,7 @@ requires = [
     "ninja",
     "torch",
     "numpy",
-    "rich",
+    "rich<15.0",
 ]
 build-backend = "setuptools.build_meta"
 
